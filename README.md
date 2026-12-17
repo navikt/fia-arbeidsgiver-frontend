@@ -1,5 +1,9 @@
 # fia-arbeidsgiver-frontend
 
+> [!IMPORTANT]
+> **Koden er flyttet.** Videre utvikling skjer i Team Pias frontend-monorepo.
+> Se [Fia arbeidsgiver i monorepoet](https://github.com/navikt/pia-frontend-monorepo/tree/main/apps/fia-arbeidsgiver-frontend) for kode og oppdatert dokumentasjon.
+
 Frontend for kartleggingsverktøy
 
 ## Forhåndskrav
